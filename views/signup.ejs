@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up & Login</title>
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="forms-container">
+            <div class="signin-signup">
+                <!-- Sign In Form -->
+                <form action="/signup/add" class="login-in-form" method="post">
+                    <h2 class="title">Sign up</h2>
+                    <div class="input-field">
+                        <span class="icon">👤</span>
+                        <input type="text" placeholder="Username"  name="username"required>
+                    </div>
+                    <div class="input-field">
+                        <span class="icon">🔒</span>
+                        <input type="password" placeholder="Password"name="password" required>
+                    </div>
+                    <input type="submit" value="Sign up" class="btn solid">
+                </form>
+              
+            </div>
+        </div>
+
+        <div class="panels-container">
+  <!-- Left Panel -->
+  <div class="panel left-panel">
+    <div class="content">
+      <h3>New here?</h3>
+      <p>Create an account and start your journey with us today</p>
+
+      <a href="/">
+         <input type="submit" value="Login" class="btn solid">
+    </a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
